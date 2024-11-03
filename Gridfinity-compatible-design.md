@@ -1,5 +1,3 @@
-## How to make laser cut design Gridfinity compatible?
-
 ### What is Gridfinity
 
 It is a modular, 3D printed open source storage system, created by Zack Freedman. 
